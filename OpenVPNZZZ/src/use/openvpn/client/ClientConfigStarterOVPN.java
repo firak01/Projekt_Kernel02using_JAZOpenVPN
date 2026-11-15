@@ -12,7 +12,7 @@ import use.openvpn.IConfigMapper4BatchOVPN;
 import use.openvpn.IConfigStarterOVPN;
 import use.openvpn.IMainOVPN;
 import basic.zBasic.ExceptionZZZ;
-import basic.zBasic.ReflectCodeZZZ;
+import basic.zBasic.reflection.ReflectCodeZZZ;
 import basic.zBasic.util.datatype.string.StringZZZ;
 import basic.zBasic.util.file.FileEasyZZZ;
 import basic.zKernel.IKernelZZZ;
