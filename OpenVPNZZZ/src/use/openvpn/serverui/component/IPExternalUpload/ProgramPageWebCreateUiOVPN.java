@@ -108,7 +108,7 @@ public class ProgramPageWebCreateUiOVPN  extends AbstractKernelProgramUIZZZ impl
 												
 				//### Arbeite mit einem JOB, der in einem anderen Projekt liegt. Also auch eine andere ini - Datei hat				
 				IKernelConfigZZZ objConfigTableHandlerModule = new ConfigHtmlTableHandlerZZZ();
-				String sProjectPathCalling=objConfig.getProjectPath();//Die Verknüpfung zur "Startapplikation".
+				String sProjectPathCalling=objConfig.getRepoProjectPath();//Die Verknüpfung zur "Startapplikation".
 				objConfigTableHandlerModule.setProjectCallingPath(sProjectPathCalling);//Der aufrufende Pfad ist dann zur Errechnung der Projektpfade wichtig
 				
 				IKernelZZZ objKernelTableHandlerModule = new KernelZZZ(objConfigTableHandlerModule, (String) null); //Damit kann man über die Startparameter ein anders konfiguriertes Kernel-Objekt erhalten.				
