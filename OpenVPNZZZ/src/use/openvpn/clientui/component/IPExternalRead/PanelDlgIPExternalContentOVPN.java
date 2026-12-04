@@ -15,7 +15,7 @@ import use.openvpn.clientui.component.IPExternalRead.ProgramIPContentOVPN;
 import use.openvpn.clientui.component.IPExternalRead.IConstantProgramIpWebOVPN;
 import basic.zBasic.ExceptionZZZ;
 import basic.zBasic.IObjectZZZ;
-import basic.zBasic.reflection.ReflectCodeZZZ;
+import basic.zBasic.reflection.code.ReflectCodeZZZ;
 import basic.zBasic.util.datatype.string.StringZZZ;
 import basic.zBasic.util.log.ReportLogZZZ;
 import basic.zBasicUI.thread.SwingWorker;
