@@ -13,8 +13,8 @@ public class ConfigOVPN  extends AbstractKernelConfigZZZ{
 	
 	//#####################################################################
 	//####### Reflektion zum Gesamtprojekt
-	static String sPROJECT_DIRECTORY = "Project_Kernel02using_JAZOpenVPN";
-	static String sPROJECT_NAME = "OpenVPNZZZ";
+	static String sREPO_PROJECT_NAME = "Project_Kernel02using_JAZOpenVPN";
+	static String sECLIPSE_PROJECT_NAME = "OpenVPNZZZ";
 	
 	public ConfigOVPN() throws ExceptionZZZ{
 		super();
@@ -47,11 +47,11 @@ public class ConfigOVPN  extends AbstractKernelConfigZZZ{
 	
 	@Override
 	public String getEclipseProjectNameDefault() throws ExceptionZZZ {
-		return ConfigOVPN.sPROJECT_NAME;
+		return ConfigOVPN.sECLIPSE_PROJECT_NAME;
 	}
 	@Override
 	public String getRepoProjectNameDefault() throws ExceptionZZZ {
-		return ConfigOVPN.sPROJECT_DIRECTORY;
+		return ConfigOVPN.sREPO_PROJECT_NAME;
 	}
 
 }
