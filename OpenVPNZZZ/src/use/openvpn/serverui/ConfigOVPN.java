@@ -46,11 +46,11 @@ public class ConfigOVPN  extends AbstractKernelConfigZZZ{
 	}
 	
 	@Override
-	public String getProjectNameDefault() throws ExceptionZZZ {
+	public String getEclipseProjectNameDefault() throws ExceptionZZZ {
 		return ConfigOVPN.sPROJECT_NAME;
 	}
 	@Override
-	public String getProjectDirectoryDefault() throws ExceptionZZZ {
+	public String getRepoProjectNameDefault() throws ExceptionZZZ {
 		return ConfigOVPN.sPROJECT_DIRECTORY;
 	}
 
